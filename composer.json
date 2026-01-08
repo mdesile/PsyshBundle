@@ -19,14 +19,14 @@
     "require": {
         "php": ">=8.0",
         "psy/psysh": "^0.12",
-        "symfony/error-handler": "^5.4|^6.0|^7.0",
-        "symfony/expression-language": "^5.4|^6.0|^7.0",
-        "symfony/framework-bundle": "^5.4|^6.0|^7.0"
+        "symfony/error-handler": "^5.4|^6.0|^7.0|^8.0",
+        "symfony/expression-language": "^5.4|^6.0|^7.0|^8.0",
+        "symfony/framework-bundle": "^5.4|^6.0|^7.0|^8.0"
     },
     "require-dev": {
         "monolog/monolog": "^3.5",
         "phpunit/phpunit": "^9.5",
-        "symfony/yaml": "^5.4|^6.0|^7.0"
+        "symfony/yaml": "^5.4|^6.0|^7.0|^8.0"
     },
 
     "autoload": {
