@@ -1,5 +1,5 @@
 {
-    "name": "theofidry/psysh-bundle",
+    "name": "mdesile/psysh-bundle",
     "type": "symfony-bundle",
     "description": "A port of the PHP REPL PsySH for Symfony.",
     "keywords": ["console", "psysh", "shell", "REPL", "symfony", "interactive"],
@@ -13,6 +13,10 @@
             "name": "Théo FIDRY",
             "email": "theo.fidry@gmail.com",
             "homepage": "https://github.com/theofidry"
+        },
+        {
+            "name": "Matthieu DESILE",
+            "email": "m.desile@ellipsa.com"
         }
     ],
 
