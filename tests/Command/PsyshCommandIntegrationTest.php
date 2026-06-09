@@ -63,7 +63,7 @@ class PsyshCommandIntegrationTest extends KernelTestCase
     public function testFindShell(): void
     {
         $application = new Application(self::$kernel);
-        $application->add($this->command);
+        $application->addCommand($this->command);
         $application->find('psysh');
 
         $this->addToAssertionCount(1);
