@@ -2,6 +2,8 @@
 
 namespace Symfony\Component\DependencyInjection\Loader\Configurator;
 
+use \Symfony\Bundle\FrameworkBundle\Test\TestContainer;
+
 return static function (ContainerConfigurator $container) {
     $services = $container->services();
     $parameters = $container->parameters();
@@ -21,14 +23,18 @@ return static function (ContainerConfigurator $container) {
         ->public()
         ->call('setShellInitializer', [service_closure('psysh.shell')]);
 
-    $services->set('test.service_container', \Symfony\Bundle\FrameworkBundle\Test\TestContainer::class)
+    $services->set('test.service_container', TestContainer::class)
         ->public()
         ->args([
             service('kernel'),
             'test.private_services_locator',
+            [],
+            [],
+            abstract_arg('the services to keep a copy of before each reset'),
+            abstract_arg('the methods to call at the end of each test'),
         ]);
 
     $services->set('test.private_services_locator', \Symfony\Component\DependencyInjection\ServiceLocator::class)
         ->public()
-        ->args([[]]);
+        ->args([abstract_arg('callable collection')]);
 };
